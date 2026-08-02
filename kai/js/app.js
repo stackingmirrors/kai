@@ -23,3 +23,7 @@ window.App = {
 };
 
 document.addEventListener("DOMContentLoaded", () => window.App.init());
+
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js");
+}
